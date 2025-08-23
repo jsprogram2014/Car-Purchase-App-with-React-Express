@@ -1,0 +1,7 @@
+.wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+.card{background:linear-gradient(180deg,#0f172a 0%, #0e1525 100%);border:1px solid var(--border);border-radius:16px;box-shadow:0 12px 36px rgba(0,0,0,.35);padding:28px 24px;max-width:520px;width:100%;text-align:center}
+.icon{width:72px;height:72px;margin:0 auto 10px;border-radius:999px;display:flex;align-items:center;justify-content:center;font-size:36px;background:linear-gradient(135deg, #22c55e, #16a34a);color:white;box-shadow:0 6px 20px rgba(16,185,129,.45)}
+.title{margin:8px 0 6px;font-size:28px}
+.subtitle{margin:0 0 16px;color:var(--muted)}
+a.btn{display:inline-block;text-decoration:none}
+.actions{display:flex;justify-content:center}

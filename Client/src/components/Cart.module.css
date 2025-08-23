@@ -1,0 +1,7 @@
+.cart{background:linear-gradient(180deg,#0f172a 0%, #0e1525 100%);border:1px solid var(--border);border-radius:14px;padding:14px}
+.cartList{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.cartItem{display:flex;justify-content:space-between;align-items:center;padding:10px;border:1px solid var(--border);border-radius:12px;background:#0b1221}
+.ciMain{display:flex;flex-direction:column}
+.ciTitle{font-weight:600}
+.ciSub{font-size:12px}
+.cartTotal{display:flex;justify-content:space-between;align-items:center;margin:12px 0 10px;padding-top:10px;border-top:1px dashed var(--border)}
